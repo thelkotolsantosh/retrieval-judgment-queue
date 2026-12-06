@@ -1,0 +1,6 @@
+run,query,document,rank
+keyword,refund,d1,1
+keyword,refund,d2,2
+keyword,refund,d4,3
+semantic,refund,d2,1
+semantic,refund,d3,2
